@@ -1,0 +1,41 @@
+# Python / Jupyter
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Secrets / credentials
+.env
+.env.*
+hf_token*
+*token*
+*.key
+*.pem
+credentials.json
+*_credentials.*
+service-account*.json
+
+# Model weights & local datasets
+models/
+checkpoints/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.h5
+*.ckpt
+*.csv
+*.parquet
+
+# Academic submission PDFs (kept locally, excluded from code repo)
+*.pdf
+
+# OS / IDE junk
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+.cursor/
