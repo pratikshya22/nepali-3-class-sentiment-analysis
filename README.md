@@ -84,14 +84,13 @@ Following the Assessment 1 proposal (which analyzed class imbalance in the origi
 
 ## Repository Contents
 
-- [`Pratikshya_Karki_DNN_notebook.ipynb`](Pratikshya_Karki_DNN_notebook.ipynb) — Main end-to-end experiment notebook (Colab T4 GPU) covering data loading (`raygx/NepCov19TweetsPlus`), EDA, shared Devanagari preprocessing, LSTM / BiLSTM / GRU / `Rajan/NepaliBERT` / `mBERT` / `Shushant/nepaliBERT` training, evaluation, and validation-weighted soft-vote ensembling.
-- [`final-nepalibert-bank-sentiment.ipynb`](final-nepalibert-bank-sentiment.ipynb) — Companion notebook fine-tuning `Shushant/nepaliBERT` on `Shushant/NepaliSentiment` as a base model for bank-domain sentiment adaptation.
+- [`nepali-sentiment-analysis.ipynb`](nepali-sentiment-analysis.ipynb) — Main end-to-end experiment notebook (Colab T4 GPU) covering data loading (`raygx/NepCov19TweetsPlus`), EDA, shared Devanagari preprocessing, LSTM / BiLSTM / GRU / `Rajan/NepaliBERT` / `mBERT` / `Shushant/nepaliBERT` training, evaluation, and validation-weighted soft-vote ensembling.
 
 ---
 
 ## How to Run
 
-1. Open [`Pratikshya_Karki_DNN_notebook.ipynb`](Pratikshya_Karki_DNN_notebook.ipynb) in Google Colab and select **Runtime → Change runtime type → T4 GPU**.
+1. Open [`nepali-sentiment-analysis.ipynb`](nepali-sentiment-analysis.ipynb) in Google Colab and select **Runtime → Change runtime type → T4 GPU**.
 2. Run the notebook from top to bottom. The dependency-install cell installs the required packages; the public dataset and pretrained model checkpoints are downloaded as needed.
 3. The notebook uses the Colab `/content/nepali_final` workspace and expects a CUDA GPU. Google Drive mounting and credentials are not required.
 
@@ -105,6 +104,3 @@ Assessment PDFs are intentionally excluded from the repository by `.gitignore`.
 - **Ethics:** The corpus contains public, source-anonymized tweets with no re-identification attempted. Because sentiment classifiers are dual-use and pandemic discourse carries temporal/demographic bias, per-class metrics and macro-F1 are reported alongside accuracy.
 
 ---
-
-**Author:** Pratikshya Karki<br>
-**Module:** CMP6228 / CMP6232 — Deep Neural Networks (Sunway College Kathmandu / Birmingham City University)
